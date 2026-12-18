@@ -7,7 +7,7 @@ license = "GPL-3.0-or-later"
 license-files = ["LICENSE", "NOTICE", "COPYING-chadwick"]
 requires-python = ">=3.11"
 dependencies = []
-authors = [{ name = "C. B. Winslow" }]
+authors = [{ name = "Blaine Winslow" }]
 keywords = ["baseball", "retrosheet", "chadwick", "cwevent", "sabermetrics", "play-by-play"]
 classifiers = [
   "Development Status :: 4 - Beta",
