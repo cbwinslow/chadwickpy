@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/cbwinslow/chadwickpy/compare/v0.4.0...v0.4.1) (2026-12-18)
+
+
+### Miscellaneous Chores
+
+* release 0.4.1 with the owner name Blaine Winslow in the package metadata ([#47](https://github.com/cbwinslow/chadwickpy/issues/47)) ([2bd22d2](https://github.com/cbwinslow/chadwickpy/commit/2bd22d2991e992f3d0d9339f38ab4283cb18d561))
+
 ## [0.4.0](https://github.com/cbwinslow/chadwickpy/compare/v0.3.0...v0.4.0) (2026-10-08)
 
 
