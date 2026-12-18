@@ -6,6 +6,9 @@
 #include <string.h>
 #include "chadwick.h"
 
+/* Defined in cwlib/game.c but not declared in any header; GCC 14 rejects a call to an undeclared function. */
+void cw_game_line_append(CWGame *game, int num_data, char **data);
+
 static int split(char *line, char **f) {
   int n = 0; char *p = line;
   f[n++] = p;
